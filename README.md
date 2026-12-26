@@ -1,6 +1,6 @@
 # LEO Investment Finder
 
-A research finder for **small, revenue-generating, social-impact pre-public
+A research finder for **small, social-impact pre-public
 companies in Latin America** that could put **$10,000 of debt financing**
 (with repayment options) to work.
 
