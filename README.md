@@ -4,7 +4,7 @@ A research finder for **small, revenue-generating, social-impact pre-public
 companies in Latin America** that could put **$10,000 of debt financing**
 (with repayment options) to work.
 
-Built for **LEO**, Columbia Business School's nonprofit investing club, whose
+Built for **LEO**, a nonprofit run by Columbia Business School students and alumni, whose
 members source, diligence, and pitch small LATAM companies for $10K debt deals.
 
 **Live demo:** enable GitHub Pages on this repo (Settings → Pages → deploy
