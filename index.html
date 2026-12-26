@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LEO Investment Finder — Pre-Public LATAM Impact Companies</title>
+<meta name="description" content="A research finder for small, revenue-generating, social-impact pre-public companies in Latin America that could fit $10,000 of debt financing. Built for LEO, Columbia Business School's nonprofit investing club.">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <h1>LEO Investment Finder</h1>
+    <p class="tagline">Small, revenue-generating, social-impact pre-public companies in Latin America
+    that could put <strong>$10,000 of debt financing</strong> to work — researched for LEO,
+    Columbia Business School's nonprofit investing club.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Search and filters">
+    <input type="search" id="search" placeholder="Search companies, sectors, countries…" aria-label="Search">
+    <select id="filter-country" aria-label="Filter by country"></select>
+    <select id="filter-impact" aria-label="Filter by impact area"></select>
+    <select id="filter-fit" aria-label="Filter by $10K debt fit">
+      <option value="">All debt-fit levels</option>
+      <option value="High">High $10K fit</option>
+      <option value="Medium">Medium $10K fit</option>
+      <option value="Low">Low $10K fit</option>
+    </select>
+    <select id="filter-revenue" aria-label="Filter by revenue status">
+      <option value="">Any revenue status</option>
+      <option value="Generating">Revenue-generating (evidenced)</option>
+      <option value="Unknown">Revenue unknown (unvetted lead)</option>
+    </select>
+    <select id="sort" aria-label="Sort">
+      <option value="fit">Sort: best $10K fit first</option>
+      <option value="newest">Sort: newest first</option>
+      <option value="name">Sort: name A–Z</option>
+    </select>
+    <label class="watch-toggle">
+      <input type="checkbox" id="watch-only"> Watchlist only
+    </label>
+  </section>
+
+  <p class="result-count" id="result-count" role="status"></p>
+  <section class="grid" id="grid" aria-live="polite"></section>
+  <p class="empty" id="empty" hidden>No companies match those filters. Try clearing the search.</p>
+
+  <section class="about">
+    <h2>How to read this list</h2>
+    <ul>
+      <li><strong>$10K debt fit</strong> rates how well a $10,000 loan with repayment options matches the company's scale and cash generation. <em>High</em> means small, operating, and with a concrete use for the money.</li>
+      <li><strong>Revenue-generating</strong> means public sources evidence actual sales. <strong>Unvetted lead</strong> means the company is operating but revenue is not published — diligence needed before any pitch.</li>
+      <li>Every card links its sources. Figures are as reported by those sources, not audited financials; private companies this small rarely publish balance sheets, so there are no debt/equity ratios to show.</li>
+      <li>The star adds a company to your watchlist, saved in your browser.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Built for <strong>LEO</strong>, Columbia Business School's nonprofit investing club.
+    Dataset generated <span id="generated-at"></span> · <span id="footer-count"></span> companies.
+    Research leads only — not investment advice.</p>
+  </div>
+</footer>
+
+<script src="data/companies.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
