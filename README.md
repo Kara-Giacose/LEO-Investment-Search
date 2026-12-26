@@ -7,8 +7,7 @@ companies in Latin America** that could put **$10,000 of debt financing**
 Built for **LEO**, a nonprofit run by Columbia Business School students and alumni, whose
 members source, diligence, and pitch small LATAM companies for $10K debt deals.
 
-**Live demo:** enable GitHub Pages on this repo (Settings → Pages → deploy
-from `main`, root folder) and the finder is online — no build step.
+**Live demo:** https://kara-giacose.github.io/LEO-Investment-Search/
 
 ## What it does
 
